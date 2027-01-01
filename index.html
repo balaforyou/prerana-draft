@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Prerana Remedial School, R.S. Puram, Coimbatore (draft)</title>
+<meta name="description" content="Draft website for Prerana, a remedial school for children with dyslexia in R.S. Puram, Coimbatore.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+
+body{margin:0}
+a{color:#0A4F50}
+a:hover{color:#063637}
+@keyframes pr-rise{from{opacity:0;transform:translateY(28px)}}
+[data-reveal]{animation:pr-rise 0.7s cubic-bezier(0.2,0.7,0.2,1) both}
+[data-reveal]:nth-child(2){animation-delay:0.08s}
+[data-reveal]:nth-child(3){animation-delay:0.16s}
+[data-reveal]:nth-child(4){animation-delay:0.24s}
+[data-reveal]:nth-child(5){animation-delay:0.32s}
+[data-reveal]:nth-child(6){animation-delay:0.4s}
+@supports (animation-timeline: view()){[data-reveal]{animation-timeline:view();animation-range:entry 0% entry 45%;animation-delay:0s}}
+@media (prefers-reduced-motion: reduce){[data-reveal]{animation:none}}
+[data-slide]{transition:opacity 0.8s ease, visibility 0.8s ease}
+@media (prefers-reduced-motion: reduce){[data-slide]{transition:none}}
+
+@media (max-width: 700px){
+  h1{font-size: 38px !important}
+  h2{font-size: 28px !important}
+  [style*="padding: 80px 32px"]{padding: 48px 20px !important}
+  [style*="padding: 72px 32px"]{padding: 44px 20px !important}
+  [style*="padding: 40px 32px 72px"]{padding: 24px 20px 48px !important}
+  [style*="gap: 56px"],[style*="gap: 48px"]{gap: 28px !important}
+  blockquote{font-size: 22px !important}
+  header{padding: 14px 20px !important}
+}
+:focus-visible{outline: 3px solid #F4B942; outline-offset: 2px}
+</style>
+</head>
+<body>
+
+<div id="root" style="font-family: 'Lexend', system-ui, sans-serif; background: #F4F7F5; color: #1B2733; font-size: 18px; line-height: 1.7; letter-spacing: 0.01em; width: 100%; box-sizing: border-box">
+
+<!-- Reading comfort bar -->
+<div style="background: #0A4F50; color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 8px 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; box-sizing: border-box">
+<span style="font-size: 15px; font-weight: 500">Reading comfort</span>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<span style="font-size: 14px">Font</span>
+<button type="button" data-act="setLexend" style="min-height: 44px; padding: 0 16px; border-radius: 22px; font-family: 'Lexend', sans-serif; font-size: 15px; cursor: pointer; background: #FFFFFF; color: #0A4F50; border: 2px solid #FFFFFF">Lexend</button>
+<button type="button" data-act="setAtkinson" style="min-height: 44px; padding: 0 16px; border-radius: 22px; font-family: 'Atkinson Hyperlegible', sans-serif; font-size: 15px; cursor: pointer; background: transparent; color: #FFFFFF; border: 2px solid rgba(255,255,255,0.65)">Atkinson</button>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<span style="font-size: 14px">Background</span>
+<button type="button" aria-label="Soft mist background" data-act="setMist" style="width: 44px; height: 44px; border-radius: 22px; cursor: pointer; background: #F4F7F5; border: 4px solid #F4B942"></button>
+<button type="button" aria-label="Warm cream background" data-act="setCream" style="width: 44px; height: 44px; border-radius: 22px; cursor: pointer; background: #FBF1D6; border: 2px solid rgba(255,255,255,0.65)"></button>
+<button type="button" aria-label="Pale sky background" data-act="setSky" style="width: 44px; height: 44px; border-radius: 22px; cursor: pointer; background: #E3EEF9; border: 2px solid rgba(255,255,255,0.65)"></button>
+</div>
+</div>
+</div>
+
+<!-- Header -->
+<header style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; box-sizing: border-box">
+<a href="#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #1B2733">
+<svg width="44" height="44" viewBox="0 0 44 44" role="img" aria-label="Prerana logo">
+<circle cx="22" cy="22" r="22" fill="#0E6A6A"></circle>
+<rect x="11" y="24" width="5" height="9" rx="2.5" fill="#FFFFFF"></rect>
+<rect x="19.5" y="17" width="5" height="16" rx="2.5" fill="#FFFFFF"></rect>
+<rect x="28" y="10" width="5" height="23" rx="2.5" fill="#F4B942"></rect>
+</svg>
+<span style="display: flex; flex-direction: column; line-height: 1.2">
+<span style="font-size: 26px; font-weight: 700; letter-spacing: 0.02em">Prerana</span>
+<span style="font-size: 13px; color: #46535F">Remedial School · RS Puram</span>
+</span>
+</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px">
+<a href="#approach" style="padding: 10px 14px; font-size: 16px; font-weight: 500; text-decoration: none; color: #1B2733">Our approach</a>
+<a href="#teach" style="padding: 10px 14px; font-size: 16px; font-weight: 500; text-decoration: none; color: #1B2733">How we teach</a>
+<a href="#benefits" style="padding: 10px 14px; font-size: 16px; font-weight: 500; text-decoration: none; color: #1B2733">Benefits</a>
+<a href="#about" style="padding: 10px 14px; font-size: 16px; font-weight: 500; text-decoration: none; color: #1B2733">About us</a>
+<a href="#visit" style="margin-left: 8px; display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 24px; background: #0E6A6A; color: #FFFFFF; font-size: 16px; font-weight: 600; text-decoration: none">Book a consultation</a>
+</nav>
+</header>
+
+<!-- Hero -->
+<section id="top" style="max-width: 1200px; margin: 0 auto; padding: 40px 32px 72px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px; box-sizing: border-box">
+<div data-reveal style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<span style="align-self: flex-start; padding: 6px 16px; border-radius: 20px; background: #DCEEEC; color: #0A4F50; font-size: 15px; font-weight: 500">Dyslexia support · RS Puram, Coimbatore</span>
+<h1 style="margin: 0; font-size: 58px; line-height: 1.14; font-weight: 700; letter-spacing: 0">Bright minds. A different way <span style="background: linear-gradient(transparent 62%, #F4B942 62%)">to read.</span></h1>
+<p style="margin: 0; max-width: 560px; font-size: 20px; color: #2E3B47">Patient, hands-on teaching that builds reading, writing and number skills, so your child's confidence grows right along with their ability.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<a href="#visit" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 30px; border-radius: 28px; background: #0E6A6A; color: #FFFFFF; font-size: 18px; font-weight: 600; text-decoration: none">Book a consultation</a>
+<a href="https://wa.me/919894098579?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20Prerana%20for%20my%20child." style="display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 28px; border: 2px solid #0E6A6A; color: #0A4F50; font-size: 18px; font-weight: 600; text-decoration: none">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A4F50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.2A8.5 8.5 0 1 1 21 11.5z"></path></svg>
+Chat on WhatsApp</a>
+</div>
+<p style="margin: 0; max-width: 560px; font-size: 15px; color: #46535F"><strong style="font-weight: 600">Prerana</strong> means motivation. For us it stands for Planned Remedial Education for Reorientation of Activities, Numbers and Alphabets.</p>
+</div>
+<div data-reveal style="flex: 1 1 340px; min-width: 0; max-width: 520px; position: relative">
+<img src="images/photo6.jpg" alt="A girl and her teacher read together in a classroom with a phonics chart" style="display: block; width: 100%; aspect-ratio: 4 / 4.6; object-fit: cover; object-position: center 45%; border-radius: 36px">
+<div style="position: absolute; left: -20px; bottom: 28px; display: flex; align-items: center; gap: 12px; padding: 12px 20px 12px 14px; border-radius: 20px; background: #FFFFFF; box-shadow: 0 6px 24px rgba(27,39,51,0.16)">
+<span style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 20px; background: #F4B942">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B2733" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.4-7 10-7 10z"></path></svg>
+</span>
+<span style="font-size: 15px; font-weight: 500; line-height: 1.35">One-to-one, at your<br>child's own pace</span>
+</div>
+</div>
+</section>
+
+<!-- Signs -->
+<section style="background: #FFFFFF; border-top: 1px solid #D9E2E0; border-bottom: 1px solid #D9E2E0">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 40px">
+<div data-reveal style="max-width: 720px; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 38px; line-height: 1.25; font-weight: 600; letter-spacing: 0">Does this sound like your child?</h2>
+<p style="margin: 0; color: #2E3B47">These children are often bright, with average or above-average intelligence, yet find letters, sounds and numbers hard to pin down. These are the signs parents tell us about first.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px">
+<div data-reveal style="flex: 1 1 240px; min-width: 0; padding: 28px; border-radius: 24px; background: #F4F7F5; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-size: 20px; font-weight: 600">Talks well, writes less</h3>
+<p style="margin: 0; font-size: 17px; color: #2E3B47">Some children talk well but cannot write down what they say. Even reading their own handwriting can be hard.</p>
+</div>
+<div data-reveal style="flex: 1 1 240px; min-width: 0; padding: 28px; border-radius: 24px; background: #F4F7F5; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-size: 20px; font-weight: 600">Strong elsewhere, stuck in studies</h3>
+<p style="margin: 0; font-size: 17px; color: #2E3B47">Medals in sport, or quick with phones and tablets, yet still cannot write alphabets and numbers properly.</p>
+</div>
+<div data-reveal style="flex: 1 1 240px; min-width: 0; padding: 28px; border-radius: 24px; background: #F4F7F5; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-size: 20px; font-weight: 600">Letters and sounds feel confusing</h3>
+<p style="margin: 0; font-size: 17px; color: #2E3B47">Connecting letters to sounds is hard, so spelling, reading and forming sentences become a struggle.</p>
+</div>
+<div data-reveal style="flex: 1 1 240px; min-width: 0; padding: 28px; border-radius: 24px; background: #F4F7F5; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-size: 20px; font-weight: 600">Maths basics do not click</h3>
+<p style="margin: 0; font-size: 17px; color: #2E3B47">Place value, the idea behind adding, subtracting, multiplying or dividing, and which number is greater or smaller.</p>
+</div>
+</div>
+<div data-reveal style="display: flex; flex-direction: column; gap: 24px; padding-top: 24px">
+<div style="max-width: 760px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 15px; font-weight: 600; color: #0A4F50; letter-spacing: 0.08em">WHAT CONNECTS THEM</span>
+<h3 style="margin: 0; font-size: 30px; line-height: 1.3; font-weight: 600">Specific Learning Disorder, or dyslexia</h3>
+<p style="margin: 0; color: #2E3B47">Dyslexia is now a common term for all the specific learning disorders, including dysgraphia and dyscalculia. Its cause is not fully clear. A child cannot simply grow out of it, but with proper help and teaching they can make real progress.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px">
+<div style="padding: 24px 28px; border-radius: 24px; background: #DCEEEC; display: flex; flex-direction: column; gap: 6px">
+<h4 style="margin: 0; font-size: 20px; font-weight: 600">Dyslexia</h4>
+<p style="margin: 0; font-size: 17px; color: #2E3B47">Reading, spelling and linking letters to sounds.</p>
+</div>
+<div style="padding: 24px 28px; border-radius: 24px; background: #FBE3A8; display: flex; flex-direction: column; gap: 6px">
+<h4 style="margin: 0; font-size: 20px; font-weight: 600">Dysgraphia</h4>
+<p style="margin: 0; font-size: 17px; color: #2E3B47">Handwriting and putting thoughts into written sentences.</p>
+</div>
+<div style="padding: 24px 28px; border-radius: 24px; background: #DCEEEC; display: flex; flex-direction: column; gap: 6px">
+<h4 style="margin: 0; font-size: 20px; font-weight: 600">Dyscalculia</h4>
+<p style="margin: 0; font-size: 17px; color: #2E3B47">Number sense, place value and the ideas behind arithmetic.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Approach -->
+<section id="approach" style="max-width: 1200px; margin: 0 auto; padding: 80px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<img data-reveal src="images/photo2.jpg" alt="A teacher and a boy work through a book together at a classroom table" style="display: block; flex: 1 1 380px; min-width: 0; max-width: 560px; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 60%; border-radius: 32px">
+<div data-reveal style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 15px; font-weight: 600; color: #0A4F50; letter-spacing: 0.08em">OUR APPROACH</span>
+<h2 style="margin: 0; font-size: 38px; line-height: 1.25; font-weight: 600; letter-spacing: 0">Understand first. Teach through every sense. Then grow.</h2>
+</div>
+<div style="display: flex; gap: 20px; align-items: flex-start">
+<div style="flex: 0 0 56px; width: 56px; height: 56px; border-radius: 18px; background: #DCEEEC; display: flex; align-items: center; justify-content: center">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0A4F50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M21 21l-4.3-4.3"></path></svg>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h3 style="margin: 0; font-size: 22px; font-weight: 600">1. Understand</h3>
+<p style="margin: 0; font-size: 17px; color: #2E3B47">We listen to you and assess your child, with help from psychiatrists, clinical psychologists and therapists where needed, to learn where reading, writing and number work get stuck, and where their strengths lie.</p>
+</div>
+</div>
+<div style="display: flex; gap: 20px; align-items: flex-start">
+<div style="flex: 0 0 56px; width: 56px; height: 56px; border-radius: 18px; background: #FBE3A8; display: flex; align-items: center; justify-content: center">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1B2733" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5z"></path><path d="M8 7h7M8 11h5"></path></svg>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h3 style="margin: 0; font-size: 22px; font-weight: 600">2. Teach, with every sense</h3>
+<p style="margin: 0; font-size: 17px; color: #2E3B47">Children see, hear, say and touch each new sound or idea. Small steps, lots of repetition, and no rush.</p>
+</div>
+</div>
+<div style="display: flex; gap: 20px; align-items: flex-start">
+<div style="flex: 0 0 56px; width: 56px; height: 56px; border-radius: 18px; background: #DCEEEC; display: flex; align-items: center; justify-content: center">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0A4F50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-8"></path><path d="M12 13c0-4 3-6 7-6 0 4-3 6-7 6z"></path><path d="M12 15c0-3-2-5-6-5 0 3 2 5 6 5z"></path></svg>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<h3 style="margin: 0; font-size: 22px; font-weight: 600">3. Grow</h3>
+<p style="margin: 0; font-size: 17px; color: #2E3B47">We celebrate progress, build study habits, and work with your child's regular school so the support carries into the classroom.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- How we teach -->
+<section id="teach" style="background: #FFFFFF; border-top: 1px solid #D9E2E0; border-bottom: 1px solid #D9E2E0">
+<div style="max-width: 1200px; margin: 0 auto; padding: 80px 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 40px">
+<div data-reveal style="max-width: 720px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 15px; font-weight: 600; color: #0A4F50; letter-spacing: 0.08em">HOW WE TEACH</span>
+<h2 style="margin: 0; font-size: 38px; line-height: 1.25; font-weight: 600; letter-spacing: 0">Support that fits your child.</h2>
+</div>
+<div data-reveal style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: grid">
+<div data-slide aria-hidden="false" style="grid-area: 1 / 1; min-width: 0; border-radius: 28px; background: #F4F7F5; overflow: hidden; display: flex; flex-wrap: wrap; opacity: 1; visibility: visible">
+<img src="images/photo6.jpg" alt="A girl writes while her teacher points to a phonics page" style="display: block; flex: 1 1 420px; min-width: 0; height: 380px; object-fit: cover; object-position: center 55%">
+<div style="flex: 1 1 320px; min-width: 0; padding: 40px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 12px">
+<span style="font-size: 15px; font-weight: 600; color: #0A4F50">1 of 6</span>
+<h3 style="margin: 0; font-size: 30px; line-height: 1.25; font-weight: 600">Multisensory learning</h3>
+<p style="margin: 0; font-size: 19px; color: #2E3B47">Phonics, letter sounds, sand tracing, word building and reading practice.</p>
+</div>
+</div>
+<div data-slide aria-hidden="true" style="grid-area: 1 / 1; min-width: 0; border-radius: 28px; background: #F4F7F5; overflow: hidden; display: flex; flex-wrap: wrap; opacity: 0; visibility: hidden">
+<img src="images/photo5.jpg" alt="A teacher shows a boy a picture-card board at a colourful table" style="display: block; flex: 1 1 420px; min-width: 0; height: 380px; object-fit: cover; object-position: center 40%">
+<div style="flex: 1 1 320px; min-width: 0; padding: 40px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 12px">
+<span style="font-size: 15px; font-weight: 600; color: #0A4F50">2 of 6</span>
+<h3 style="margin: 0; font-size: 30px; line-height: 1.25; font-weight: 600">Individual scaffolding</h3>
+<p style="margin: 0; font-size: 19px; color: #2E3B47">Picture cards, visual schedules, sorting, matching and step-by-step instruction.</p>
+</div>
+</div>
+<div data-slide aria-hidden="true" style="grid-area: 1 / 1; min-width: 0; border-radius: 28px; background: #F4F7F5; overflow: hidden; display: flex; flex-wrap: wrap; opacity: 0; visibility: hidden">
+<img src="images/photo4.jpg" alt="A teacher gently guides a child's pencil while he writes" style="display: block; flex: 1 1 420px; min-width: 0; height: 380px; object-fit: cover; object-position: center 35%">
+<div style="flex: 1 1 320px; min-width: 0; padding: 40px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 12px">
+<span style="font-size: 15px; font-weight: 600; color: #0A4F50">3 of 6</span>
+<h3 style="margin: 0; font-size: 30px; line-height: 1.25; font-weight: 600">Foundational skills</h3>
+<p style="margin: 0; font-size: 19px; color: #2E3B47">Handwriting, fine motor coordination and structured exercises.</p>
+</div>
+</div>
+<div data-slide aria-hidden="true" style="grid-area: 1 / 1; min-width: 0; border-radius: 28px; background: #F4F7F5; overflow: hidden; display: flex; flex-wrap: wrap; opacity: 0; visibility: hidden">
+<img src="images/photo3.jpg" alt="A teacher and a young boy play with stacking toys in a bright room" style="display: block; flex: 1 1 420px; min-width: 0; height: 380px; object-fit: cover; object-position: 42% 40%">
+<div style="flex: 1 1 320px; min-width: 0; padding: 40px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 12px">
+<span style="font-size: 15px; font-weight: 600; color: #0A4F50">4 of 6</span>
+<h3 style="margin: 0; font-size: 30px; line-height: 1.25; font-weight: 600">Social and communication</h3>
+<p style="margin: 0; font-size: 19px; color: #2E3B47">Interaction, listening, turn-taking and learning with peers.</p>
+</div>
+</div>
+<div data-slide aria-hidden="true" style="grid-area: 1 / 1; min-width: 0; border-radius: 28px; background: #F4F7F5; overflow: hidden; display: flex; flex-wrap: wrap; opacity: 0; visibility: hidden">
+<img src="images/photo2.jpg" alt="A boy writes while his teacher turns the pages of a book" style="display: block; flex: 1 1 420px; min-width: 0; height: 380px; object-fit: cover; object-position: center 70%">
+<div style="flex: 1 1 320px; min-width: 0; padding: 40px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 12px">
+<span style="font-size: 15px; font-weight: 600; color: #0A4F50">5 of 6</span>
+<h3 style="margin: 0; font-size: 30px; line-height: 1.25; font-weight: 600">Building independence</h3>
+<p style="margin: 0; font-size: 19px; color: #2E3B47">Growing confidence to plan, try and finish tasks on their own.</p>
+</div>
+</div>
+<div data-slide aria-hidden="true" style="grid-area: 1 / 1; min-width: 0; border-radius: 28px; background: #F4F7F5; overflow: hidden; display: flex; flex-wrap: wrap; opacity: 0; visibility: hidden">
+<img src="images/photo1.jpg" alt="A teacher smiles as a boy writes in his notebook" style="display: block; flex: 1 1 420px; min-width: 0; height: 380px; object-fit: cover; object-position: center 40%">
+<div style="flex: 1 1 320px; min-width: 0; padding: 40px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: center; gap: 12px">
+<span style="font-size: 15px; font-weight: 600; color: #0A4F50">6 of 6</span>
+<h3 style="margin: 0; font-size: 30px; line-height: 1.25; font-weight: 600">After-school classes</h3>
+<p style="margin: 0; font-size: 19px; color: #2E3B47">Held after school hours, so your child stays in their regular school with no pull-out from the main stream. [Class timings to confirm]</p>
+</div>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<button type="button" data-act="togglePlay" id="playBtn" aria-label="Pause slideshow" style="width: 44px; height: 44px; border-radius: 22px; border: 2px solid #0E6A6A; background: #0E6A6A; color: #FFFFFF; cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path id="playIcon" d="M9 5v14M15 5v14"></path></svg></button>
+<button type="button" data-act="go0" aria-pressed="true" style="min-height: 44px; padding: 0 18px; border-radius: 22px; border: 2px solid #0E6A6A; background: #0E6A6A; color: #FFFFFF; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer">Multisensory</button>
+<button type="button" data-act="go1" aria-pressed="false" style="min-height: 44px; padding: 0 18px; border-radius: 22px; border: 2px solid #0E6A6A; background: transparent; color: #0A4F50; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer">Scaffolding</button>
+<button type="button" data-act="go2" aria-pressed="false" style="min-height: 44px; padding: 0 18px; border-radius: 22px; border: 2px solid #0E6A6A; background: transparent; color: #0A4F50; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer">Foundational skills</button>
+<button type="button" data-act="go3" aria-pressed="false" style="min-height: 44px; padding: 0 18px; border-radius: 22px; border: 2px solid #0E6A6A; background: transparent; color: #0A4F50; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer">Social</button>
+<button type="button" data-act="go4" aria-pressed="false" style="min-height: 44px; padding: 0 18px; border-radius: 22px; border: 2px solid #0E6A6A; background: transparent; color: #0A4F50; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer">Independence</button>
+<button type="button" data-act="go5" aria-pressed="false" style="min-height: 44px; padding: 0 18px; border-radius: 22px; border: 2px solid #0E6A6A; background: transparent; color: #0A4F50; font-family: inherit; font-size: 15px; font-weight: 600; cursor: pointer">After-school</button>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Benefits -->
+<section id="benefits" style="background: #0E6A6A; color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 40px">
+<div data-reveal style="max-width: 720px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 15px; font-weight: 600; color: #F4B942; letter-spacing: 0.08em">THE DIFFERENCE</span>
+<h2 style="margin: 0; font-size: 38px; line-height: 1.25; font-weight: 600; letter-spacing: 0">How it helps your child</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px">
+<div data-reveal style="display: flex; flex-direction: column; gap: 10px">
+<svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#F4B942"></circle><path d="M7 12.5 L10.5 16 L17 9" fill="none" stroke="#1B2733" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<h3 style="margin: 0; font-size: 22px; font-weight: 600">Skills catch up</h3>
+<p style="margin: 0; font-size: 17px; color: #DCEEEC">Targeted teaching fills the gaps, one small step at a time.</p>
+</div>
+<div data-reveal style="display: flex; flex-direction: column; gap: 10px">
+<svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#F4B942"></circle><path d="M7 12.5 L10.5 16 L17 9" fill="none" stroke="#1B2733" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<h3 style="margin: 0; font-size: 22px; font-weight: 600">Confidence returns</h3>
+<p style="margin: 0; font-size: 17px; color: #DCEEEC">Steady little successes replace frustration and avoidance.</p>
+</div>
+<div data-reveal style="display: flex; flex-direction: column; gap: 10px">
+<svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#F4B942"></circle><path d="M7 12.5 L10.5 16 L17 9" fill="none" stroke="#1B2733" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<h3 style="margin: 0; font-size: 22px; font-weight: 600">Strategies for life</h3>
+<p style="margin: 0; font-size: 17px; color: #DCEEEC">Children learn ways to study and cope that work in any classroom.</p>
+</div>
+<div data-reveal style="display: flex; flex-direction: column; gap: 10px">
+<svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#F4B942"></circle><path d="M7 12.5 L10.5 16 L17 9" fill="none" stroke="#1B2733" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<h3 style="margin: 0; font-size: 22px; font-weight: 600">Proper help works</h3>
+<p style="margin: 0; font-size: 17px; color: #DCEEEC">Children do not simply grow out of it, but with proper help many finish school and blossom with confidence.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Parent voices -->
+<section style="background: #F4B942">
+<div style="max-width: 900px; margin: 0 auto; padding: 72px 32px 64px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 28px; text-align: center">
+<h2 data-reveal style="margin: 0; font-size: 34px; line-height: 1.3; font-weight: 600; letter-spacing: 0; color: #1B2733">What parents tell us</h2>
+<div role="group" aria-roledescription="carousel" aria-label="What parents tell us" style="display: grid; width: 100%; min-height: 230px; align-items: center">
+<figure data-slide aria-hidden="false" style="grid-area: 1 / 1; margin: 0; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; opacity: 1; visibility: visible">
+<blockquote style="margin: 0; font-size: 28px; line-height: 1.5; font-weight: 500; color: #1B2733">He won medals in running and volleyball. He helps me at home. When it comes to studies, <strong style="font-weight: 700">I don’t know why he fails always.</strong></blockquote>
+<figcaption style="font-size: 16px; font-weight: 600; color: #1B2733">Mother of a Class VII boy</figcaption>
+</figure>
+<figure data-slide aria-hidden="true" style="grid-area: 1 / 1; margin: 0; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; opacity: 0; visibility: hidden">
+<blockquote style="margin: 0; font-size: 28px; line-height: 1.5; font-weight: 500; color: #1B2733">Teachers called us and said they can’t send her for Board Exams. <strong style="font-weight: 700">She doesn’t write anything properly.</strong></blockquote>
+<figcaption style="font-size: 16px; font-weight: 600; color: #1B2733">Father of a Class IX girl</figcaption>
+</figure>
+<figure data-slide aria-hidden="true" style="grid-area: 1 / 1; margin: 0; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; opacity: 0; visibility: hidden">
+<blockquote style="margin: 0; font-size: 28px; line-height: 1.5; font-weight: 500; color: #1B2733">He is good with even the latest mobiles and tabs. <strong style="font-weight: 700">But he cannot even write alphabets and numbers properly.</strong></blockquote>
+<figcaption style="font-size: 16px; font-weight: 600; color: #1B2733">Parents of a 7-year-old boy</figcaption>
+</figure>
+</div>
+<div style="display: flex; align-items: center; gap: 4px">
+<button type="button" data-act="qToggle" id="qBtn" aria-label="Pause quotes" style="width: 44px; height: 44px; border-radius: 22px; border: 2px solid #1B2733; background: #1B2733; cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path id="qPlayIcon" d="M9 5v14M15 5v14"></path></svg></button>
+<button type="button" data-act="qgo0" aria-label="Show quote 1 of 3" aria-pressed="true" style="width: 44px; height: 44px; border-radius: 22px; border: none; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0"><span style="display: block; width: 14px; height: 14px; border-radius: 7px; border: 2px solid #1B2733; background: #1B2733"></span></button>
+<button type="button" data-act="qgo1" aria-label="Show quote 2 of 3" aria-pressed="false" style="width: 44px; height: 44px; border-radius: 22px; border: none; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0"><span style="display: block; width: 14px; height: 14px; border-radius: 7px; border: 2px solid #1B2733; background: transparent"></span></button>
+<button type="button" data-act="qgo2" aria-label="Show quote 3 of 3" aria-pressed="false" style="width: 44px; height: 44px; border-radius: 22px; border: none; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 0"><span style="display: block; width: 14px; height: 14px; border-radius: 7px; border: 2px solid #1B2733; background: transparent"></span></button>
+</div>
+<p style="margin: 0; font-size: 19px; line-height: 1.5; font-weight: 500; color: #1B2733">Well, something connects all these children. <strong style="font-weight: 700">It is dyslexia, a specific learning disorder.</strong></p>
+</div>
+</section>
+
+<!-- About -->
+<section id="about" style="max-width: 1200px; margin: 0 auto; padding: 80px 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
+<div data-reveal style="flex: 1 1 300px; min-width: 0; max-width: 400px">
+<div data-picture-slot style="width: 100%; aspect-ratio: 4 / 5; border-radius: 32px; background: #DCEEEC; color: #0A4F50; font-size: 16px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; box-sizing: border-box">Photo of Ms. Anitha Pradeep</div>
+</div>
+<div data-reveal style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<span style="font-size: 15px; font-weight: 600; color: #0A4F50; letter-spacing: 0.08em">ABOUT US</span>
+<h2 style="margin: 0; font-size: 38px; line-height: 1.25; font-weight: 600; letter-spacing: 0">Meet Ms. Anitha Pradeep</h2>
+<p style="margin: 0; font-size: 20px; font-weight: 500; color: #0A4F50">Qualified Special Educator · twenty years of teaching children with learning difficulties</p>
+<p style="margin: 0; color: #2E3B47">Many of the children she has taught would have dropped out of school. They went on to complete secondary and higher secondary school, and blossomed with confidence.</p>
+<p style="margin: 0; color: #2E3B47">One-to-one teaching is what these children need, and it makes remedial education costly. Many parents also hesitate to send their children to such centres, for fear of their child getting “branded”. So after twenty years at her previous place of work, she started Prerana with three aims.</p>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px">
+<div data-reveal style="padding: 28px; border-radius: 24px; background: #DCEEEC; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-size: 22px; font-weight: 600">More affordable</h3>
+<p style="margin: 0; font-size: 17px; color: #2E3B47">To make remedial education more affordable to parents.</p>
+</div>
+<div data-reveal style="padding: 28px; border-radius: 24px; background: #FBE3A8; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-size: 22px; font-weight: 600">After school hours</h3>
+<p style="margin: 0; font-size: 17px; color: #2E3B47">To avoid pull-out from the main stream by offering the training after school hours.</p>
+</div>
+<div data-reveal style="padding: 28px; border-radius: 24px; background: #DCEEEC; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-size: 22px; font-weight: 600">No fear of branding</h3>
+<p style="margin: 0; font-size: 17px; color: #2E3B47">And so to reduce the fear of getting branded.</p>
+</div>
+</div>
+<div data-reveal style="padding: 32px 36px; border-radius: 28px; background: #FFFFFF; border: 1px solid #D9E2E0; display: flex; flex-wrap: wrap; gap: 16px 40px; align-items: flex-start">
+<div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<h3 style="margin: 0; font-size: 22px; font-weight: 600">We can assess your child</h3>
+<p style="margin: 0; font-size: 17px; color: #2E3B47">Assessment facilities, with the help of two psychiatrists, and clinical psychologists, social workers, occupational therapists and speech pathologists.</p>
+</div>
+<ul style="flex: 1 1 320px; min-width: 0; margin: 0; padding-left: 22px; font-size: 17px; color: #2E3B47">
+<li>Dr. D. Pradeep, D.P.M., M.D. (Psychiatry)</li>
+<li>Dr. Mridula Pradeep, M.D. (Psychiatry)</li>
+<li>Clinical psychologists and social workers</li>
+<li>Occupational therapists and speech pathologists</li>
+</ul>
+</div>
+</section>
+
+<!-- Visit -->
+<section id="visit" style="background: #FFFFFF; border-top: 1px solid #D9E2E0">
+<div style="max-width: 1200px; margin: 0 auto; padding: 80px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px">
+<div data-reveal style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<span style="font-size: 15px; font-weight: 600; color: #0A4F50; letter-spacing: 0.08em">VISIT US</span>
+<h2 style="margin: 0; font-size: 38px; line-height: 1.25; font-weight: 600; letter-spacing: 0">Feel free to visit us.</h2>
+<p style="margin: 0; color: #2E3B47">Call us between 10 am and 12 noon, Monday to Saturday, or message us on WhatsApp and we will talk through how we can help your child.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<a href="tel:+919894098579" style="display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 28px; background: #0E6A6A; color: #FFFFFF; font-size: 18px; font-weight: 600; text-decoration: none">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"></path></svg>
+Call 098940 98579</a>
+<a href="https://wa.me/919894098579?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20Prerana%20for%20my%20child." style="display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 28px; border: 2px solid #0E6A6A; color: #0A4F50; font-size: 18px; font-weight: 600; text-decoration: none">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0A4F50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.2A8.5 8.5 0 1 1 21 11.5z"></path></svg>
+Chat on WhatsApp</a>
+</div>
+<div style="max-width: 520px; padding: 28px 32px; border-radius: 24px; background: #0E6A6A; color: #FFFFFF; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 18px; line-height: 1.6">Dear parent, great people like Edison, Churchill and Einstein are said to have been dyslexic. We don’t claim to make your child a genius. But provided we strive together, we are confident of finding a very special person in your family, in <strong style="font-weight: 700; color: #F4B942">your child</strong>.</p>
+</div>
+</div>
+<div data-reveal style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="min-height: 280px; border-radius: 24px; background: #DCEEEC; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; padding: 24px; box-sizing: border-box">
+<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#0A4F50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>
+<span style="font-size: 15px; color: #0A4F50">[Embed Google Map: Bashyagarulu Road, R.S. Puram]</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h3 style="margin: 0; font-size: 20px; font-weight: 600">Prerana</h3>
+<p style="margin: 0; font-size: 17px; color: #2E3B47">[Door no. and street], near Bashyagarulu Road, R.S. Puram, Coimbatore 641002</p>
+<p style="margin: 0; font-size: 17px; color: #2E3B47">Phone: 098940 98579 · [second number]</p>
+<p style="margin: 0; font-size: 17px; color: #2E3B47">Call between 10 am and 12 noon, Monday to Saturday</p>
+<p style="margin: 0; font-size: 17px; color: #2E3B47">Email: [EMAIL ADDRESS, if any]</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer style="background: #1B2733; color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 48px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px 48px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 22px; font-weight: 700">Prerana</span>
+<span style="font-size: 15px; color: #D5DDE3">Planned Remedial Education for Reorientation of Activities, Numbers and Alphabets · R.S. Puram, Coimbatore</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: flex-start">
+<a href="#approach" style="color: #FFFFFF; font-size: 15px">Our approach</a>
+<a href="#teach" style="color: #FFFFFF; font-size: 15px">How we teach</a>
+<a href="#about" style="color: #FFFFFF; font-size: 15px">About us</a>
+<a href="#visit" style="color: #FFFFFF; font-size: 15px">Contact</a>
+<a href="tel:+919894098579" style="color: #FFFFFF; font-size: 15px">098940 98579</a>
+</div>
+<span style="width: 100%; font-size: 14px; color: #D5DDE3">© 2026 Prerana Remedial School · [Registration or affiliation details] · Images are for illustration.</span>
+</div>
+</footer>
+
+</div>
+
+<script>
+(function(){
+  var st={font:'lexend',tint:'mist',slide:0,paused:false,q:0,qpaused:false,n:0};
+  var $=function(s,r){return (r||document).querySelector(s)};
+  var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+  var root=$('#root');
+  var mq=window.matchMedia('(prefers-reduced-motion: reduce)');
+  var timer=null;
+  var progSlides=$$('[data-slide]').filter(function(e){return !e.closest('[role=group]')});
+  var quoteSlides=$$('[role=group] [data-slide]');
+  function btn(a){return $('[data-act="'+a+'"]')}
+  function render(){
+    root.style.fontFamily=st.font==='lexend'?"'Lexend', system-ui, sans-serif":"'Atkinson Hyperlegible', system-ui, sans-serif";
+    root.style.background={mist:'#F4F7F5',cream:'#FBF1D6',sky:'#E3EEF9'}[st.tint];
+    [['setLexend','lexend'],['setAtkinson','atkinson']].forEach(function(p){var b=btn(p[0]),on=st.font===p[1];b.style.background=on?'#FFFFFF':'transparent';b.style.color=on?'#0A4F50':'#FFFFFF';b.style.borderColor=on?'#FFFFFF':'rgba(255,255,255,0.65)';});
+    [['setMist','mist'],['setCream','cream'],['setSky','sky']].forEach(function(p){btn(p[0]).style.border=st.tint===p[1]?'4px solid #F4B942':'2px solid rgba(255,255,255,0.65)';});
+    progSlides.forEach(function(e,i){var a=i===st.slide;e.style.opacity=a?1:0;e.style.visibility=a?'visible':'hidden';e.setAttribute('aria-hidden',a?'false':'true');var b=btn('go'+i);b.setAttribute('aria-pressed',a?'true':'false');b.style.background=a?'#0E6A6A':'transparent';b.style.color=a?'#FFFFFF':'#0A4F50';});
+    quoteSlides.forEach(function(e,i){var a=i===st.q;e.style.opacity=a?1:0;e.style.visibility=a?'visible':'hidden';e.setAttribute('aria-hidden',a?'false':'true');var b=btn('qgo'+i);b.setAttribute('aria-pressed',a?'true':'false');b.firstChild.style.background=a?'#1B2733':'transparent';});
+    var pl=!st.paused&&!!timer, ql=!st.qpaused&&!!timer;
+    $('#playIcon').setAttribute('d',pl?'M9 5v14M15 5v14':'M7 4l13 8-13 8z');$('#playBtn').setAttribute('aria-label',pl?'Pause slideshow':'Play slideshow');
+    $('#qPlayIcon').setAttribute('d',ql?'M9 5v14M15 5v14':'M7 4l13 8-13 8z');$('#qBtn').setAttribute('aria-label',ql?'Pause quotes':'Play quotes');
+  }
+  function start(){ if(timer) return; timer=setInterval(function(){ st.n++; if(!st.paused) st.slide=(st.slide+1)%6; if(!st.qpaused&&st.n%2===0) st.q=(st.q+1)%3; render(); },5000); render(); }
+  function stop(){ clearInterval(timer); timer=null; render(); }
+  var acts={
+    setLexend:function(){st.font='lexend'},setAtkinson:function(){st.font='atkinson'},
+    setMist:function(){st.tint='mist'},setCream:function(){st.tint='cream'},setSky:function(){st.tint='sky'},
+    togglePlay:function(){ if(!st.paused&&timer){st.paused=true}else{start();st.paused=false} },
+    qToggle:function(){ if(!st.qpaused&&timer){st.qpaused=true}else{start();st.qpaused=false} }
+  };
+  for(var i=0;i<6;i++)(function(i){acts['go'+i]=function(){st.slide=i;st.paused=true}})(i);
+  for(var k=0;k<3;k++)(function(k){acts['qgo'+k]=function(){st.q=k;st.qpaused=true}})(k);
+  document.addEventListener('click',function(e){var b=e.target.closest('[data-act]');if(!b)return;var f=acts[b.getAttribute('data-act')];if(f){f();render();}});
+  mq.addEventListener&&mq.addEventListener('change',function(e){e.matches?stop():start()});
+  if(!mq.matches) start(); else render();
+})();
+</script>
+</body>
+</html>
